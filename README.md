@@ -146,6 +146,7 @@
 | [0621-task-scheduler](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0621-task-scheduler) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1834-single-threaded-cpu](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1834-single-threaded-cpu) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -207,6 +208,7 @@
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1046-last-stone-weight) |
 | [1834-single-threaded-cpu](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1834-single-threaded-cpu) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -252,6 +254,7 @@
 | [0189-rotate-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0283-move-zeroes) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Heap (Priority Queue)
 |  |
@@ -327,6 +330,7 @@
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0621-task-scheduler) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 ## Union-Find
 |  |
 | ------- |
