@@ -114,6 +114,7 @@
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0435-non-overlapping-intervals) |
+| [0509-fibonacci-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -270,6 +271,7 @@
 | ------- |
 | [0189-rotate-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
 |  |
@@ -335,4 +337,12 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0128-longest-consecutive-sequence) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
