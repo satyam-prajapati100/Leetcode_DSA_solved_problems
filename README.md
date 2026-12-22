@@ -112,6 +112,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0509-fibonacci-number) |
@@ -269,6 +270,7 @@
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0509-fibonacci-number) |
@@ -344,5 +346,6 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
