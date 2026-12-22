@@ -11,6 +11,17 @@ public:
     int climbStairs(int n) {
         vector<int>dp(n+2 ,-1);
 
-        return count(0 , n , dp);  
+        //  bottom up approch 
+
+        int curr =0 , next1 = 1 , next2 = 0 ;
+        for (int i=n-1 ; i>= 0 ; i--){
+            curr = next1 + next2 ;
+            next2 = next1;
+            next1 = curr;
+            
+        }
+        return curr ;
+
+        // return count(0 , n , dp);  
     }
 };
