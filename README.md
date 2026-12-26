@@ -188,6 +188,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0054-spiral-matrix) |
 | [0057-insert-interval](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0057-insert-interval) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -274,6 +275,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0268-missing-number) |
@@ -302,6 +304,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0054-spiral-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2965-find-missing-and-repeated-values) |
