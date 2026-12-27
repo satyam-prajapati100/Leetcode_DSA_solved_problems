@@ -123,6 +123,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0073-set-matrix-zeroes](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -191,6 +192,7 @@
 | [0048-rotate-image](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0054-spiral-matrix) |
 | [0057-insert-interval](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0057-insert-interval) |
+| [0073-set-matrix-zeroes](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0118-pascals-triangle) |
@@ -306,6 +308,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0073-set-matrix-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
