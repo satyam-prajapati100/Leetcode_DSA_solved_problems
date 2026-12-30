@@ -130,6 +130,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0560-subarray-sum-equals-k) |
@@ -147,6 +148,7 @@
 | [0075-sort-colors](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0435-non-overlapping-intervals) |
@@ -207,6 +209,7 @@
 | [0189-rotate-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0283-move-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -305,12 +308,14 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0229-majority-element-ii) |
 | [0621-task-scheduler](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0621-task-scheduler) |
 | [0992-subarrays-with-k-different-integers](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0992-subarrays-with-k-different-integers) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0229-majority-element-ii) |
 ## Matrix
 |  |
 | ------- |
