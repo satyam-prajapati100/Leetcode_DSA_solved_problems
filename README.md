@@ -140,6 +140,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2965-find-missing-and-repeated-values](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
@@ -226,6 +227,7 @@
 | [1046-last-stone-weight](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1046-last-stone-weight) |
 | [1834-single-threaded-cpu](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1834-single-threaded-cpu) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -311,6 +313,7 @@
 | [0229-majority-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0229-majority-element-ii) |
 | [0621-task-scheduler](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0621-task-scheduler) |
 | [0992-subarrays-with-k-different-integers](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -352,6 +355,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0424-longest-repeating-character-replacement) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Greedy
 |  |
 | ------- |
