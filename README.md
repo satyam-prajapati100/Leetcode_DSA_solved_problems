@@ -117,6 +117,7 @@
 | [0118-pascals-triangle](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0152-maximum-product-subarray](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0152-maximum-product-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0509-fibonacci-number) |
 ## Hash Table
@@ -208,6 +209,7 @@
 | [0118-pascals-triangle](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0209-minimum-size-subarray-sum) |
