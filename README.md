@@ -9,6 +9,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0173-binary-search-tree-iterator) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1021-remove-outermost-parentheses](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1021-remove-outermost-parentheses) |
 ## Tree
 |  |
 | ------- |
@@ -372,6 +373,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0424-longest-repeating-character-replacement) |
+| [1021-remove-outermost-parentheses](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1021-remove-outermost-parentheses) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Greedy
 |  |
@@ -424,4 +426,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1791-find-center-of-star-graph) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
