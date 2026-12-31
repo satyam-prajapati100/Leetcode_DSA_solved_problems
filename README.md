@@ -185,6 +185,7 @@
 | [0704-binary-search](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1901-find-a-peak-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1901-find-a-peak-element-ii) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Bit Manipulation
 |  |
@@ -237,6 +238,7 @@
 | [1046-last-stone-weight](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1046-last-stone-weight) |
 | [1834-single-threaded-cpu](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1834-single-threaded-cpu) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1901-find-a-peak-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1901-find-a-peak-element-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2302-count-subarrays-with-score-less-than-k) |
@@ -340,6 +342,7 @@
 | [0073-set-matrix-zeroes](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1901-find-a-peak-element-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1901-find-a-peak-element-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
 |  |
