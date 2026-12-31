@@ -420,4 +420,8 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0493-reverse-pairs) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
