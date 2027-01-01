@@ -180,6 +180,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0278-first-bad-version) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0493-reverse-pairs](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0540-single-element-in-a-sorted-array) |
@@ -430,4 +431,8 @@
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/1021-remove-outermost-parentheses) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/satyam-prajapati100/Leetcode_DSA_solved_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
